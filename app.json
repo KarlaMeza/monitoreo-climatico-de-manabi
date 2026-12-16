@@ -1,0 +1,181 @@
+{
+  "version": "0.3",
+  "kind": "app",
+  "generatedAt": "2026-12-16T21:50:06.199Z",
+  "item": {
+    "title": "Monitoreo climático de Manabí",
+    "subtitle": "Condiciones promedio por parroquia y cantón"
+  },
+  "map": {
+    "type": "webmap",
+    "path": "./map.json"
+  },
+  "app": {
+    "template": "nova-app",
+    "preset": "dashboard",
+    "showHeader": true,
+    "theme": {
+      "mode": "dark",
+      "accent": "slate",
+      "overrides": {
+        "light": {
+          "background": "#eef6ff",
+          "surface": "#ffffff",
+          "surfaceRaised": "#f6faff",
+          "foreground": "#0b1f33",
+          "foregroundMuted": "#47627c",
+          "border": "#aec6dc",
+          "accent": "#166ea9",
+          "accentHover": "#0d82c5",
+          "accentActive": "#075387",
+          "accentLabel": "#ffffff",
+          "info": "#166ea9",
+          "chrome": "#0b2e4f",
+          "chromeText": "#ffffff",
+          "chromeAccent": "#65b8ed"
+        },
+        "dark": {
+          "background": "#061426",
+          "surface": "#0b2038",
+          "surfaceRaised": "#102a47",
+          "foreground": "#e8f1ff",
+          "foregroundMuted": "#a9c2e0",
+          "border": "#244666",
+          "accent": "#3b9fe8",
+          "accentHover": "#68b8f0",
+          "accentActive": "#1d78bd",
+          "accentLabel": "#061426",
+          "info": "#3b9fe8",
+          "chrome": "#061426",
+          "chromeText": "#e8f1ff",
+          "chromeAccent": "#3b9fe8"
+        },
+        "style": {
+          "panels": "rail",
+          "edges": "hairline",
+          "depth": "soft",
+          "titles": "plain",
+          "figures": "display",
+          "figureTone": "accent"
+        }
+      }
+    },
+    "layout": {
+      "header": {
+        "hidden": false,
+        "height": "72px",
+        "collapsed": false,
+        "blocks": [
+          {
+            "type": "text",
+            "id": "encabezado-clima",
+            "content": " ",
+            "format": "plain"
+          }
+        ]
+      },
+      "left": {
+        "hidden": false,
+        "width": "440px",
+        "title": "Monitoreo climático",
+        "collapsed": false,
+        "blocks": [
+          {
+            "type": "customMount",
+            "id": "climate-dashboard-panel",
+            "title": "Filtros, promedios y lecturas"
+          }
+        ]
+      }
+    },
+    "layoutMode": "docked",
+    "widgets": [
+      {
+        "id": "clima-legend",
+        "type": "legend",
+        "slot": "bottom-left",
+        "title": "Leyenda",
+        "config": {}
+      },
+      {
+        "id": "clima-layer-list",
+        "type": "layerList",
+        "slot": "top-right",
+        "title": "Capas",
+        "config": {}
+      },
+      {
+        "id": "default-basemap-gallery",
+        "type": "basemapGallery",
+        "slot": "top-right",
+        "config": {}
+      }
+    ],
+    "interactions": [],
+    "elementStyles": [
+      {
+        "id": "fixed-dashboard-title",
+        "selector": "#app-title",
+        "declarations": {
+          "font-size": "22px",
+          "white-space": "nowrap",
+          "overflow": "visible",
+          "text-overflow": "clip"
+        }
+      },
+      {
+        "id": "header-climate-note",
+        "selector": "[data-block-id=\"encabezado-clima\"]",
+        "declarations": {
+          "font-size": "12px",
+          "line-height": "1.25",
+          "white-space": "nowrap",
+          "overflow": "visible",
+          "text-overflow": "clip"
+        }
+      }
+    ],
+    "behaviors": [
+      {
+        "id": "climate-monitoring-dashboard",
+        "label": "Filtros dependientes y monitoreo climático",
+        "bundlePath": "./runtime/behaviors/climate-monitoring-dashboard-7e4ee5f53ad7e66f.js",
+        "sourceSha256": "7e4ee5f53ad7e66ff5d4d9d88699b26684b368ebc4088b547266522aa3d27648",
+        "modulePaths": [],
+        "config": {
+          "layerId": "1a27ff6a914-layer-71"
+        },
+        "mounts": [
+          "climate-dashboard-panel"
+        ],
+        "ownedLayerIds": [],
+        "interactions": [],
+        "installedAt": "2026-12-16T22:09:29.143Z"
+      }
+    ]
+  },
+  "nova": {
+    "basename": "c17ab20a-e582-4332-971c-ab1d3b2e831a",
+    "presentationMode": "app",
+    "ownedGraphicsLayerIds": [],
+    "origin": {
+      "portalUrl": "https://glxecuador.maps.arcgis.com",
+      "mapId": "output-29bb4267-b5b0-4ad1-a86c-c1f28f7bd338",
+      "mapName": "New Conversation",
+      "viewMode": "2d",
+      "capturedAt": "2026-12-16T21:51:38.772Z",
+      "sourceItem": {
+        "itemId": "734e22401f19484ba6193f88e87175b4",
+        "portalUrl": "https://glxecuador.maps.arcgis.com"
+      }
+    },
+    "sourceSelection": {
+      "mode": "all"
+    },
+    "unsupportedLayers": [],
+    "degradedFeatures": [],
+    "notes": [
+      "Opened from portal item 734e22401f19484ba6193f88e87175b4 at https://glxecuador.maps.arcgis.com/sharing/rest."
+    ]
+  }
+}

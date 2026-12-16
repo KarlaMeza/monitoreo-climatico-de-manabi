@@ -1,0 +1,18 @@
+{
+  "kind": "arcgis-nova-deployable-app",
+  "version": "0.1",
+  "generatedAt": "2026-12-16T21:51:38.772Z",
+  "title": "Monitoreo climático de Manabí",
+  "authMode": "oauth",
+  "entry": "index.html",
+  "sourceAppPath": "outputs/apps/2026-12-16T21-50-06-c17ab20a-e582-4332-971c-ab1d3b2e831a/index.html",
+  "files": {
+    "app": "app.json",
+    "map": "map.json",
+    "runtime": "app.js",
+    "auth": "standalone-auth.js"
+  },
+  "portalUrl": "https://glxecuador.maps.arcgis.com",
+  "appId": "QD4YY9SaXnOlFk3g",
+  "deploymentUrl": "https://karlameza.github.io/monitoreo-climatico-de-manabi/"
+}
